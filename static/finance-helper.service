@@ -1,9 +1,0 @@
-[Unit]
-Description=School Contracts website and email alerts
-
-[Service]
-ExecStart=/usr/bin/python3 /home/dante/finance-helper/server.py
-Restart=on-failure
-
-[Install]
-WantedBy=default.target
